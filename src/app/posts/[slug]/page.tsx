@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/lib/api";
 import { SITE_NAME } from "@/lib/constants";
-import markdownToHtml from "@/lib/markdownToHtml";
 import Container from "@/app/_components/container";
 import { PostBody } from "@/app/_components/post-body";
 import { PostHeader } from "@/app/_components/post-header";
@@ -15,14 +14,12 @@ export default async function Post(props: Params) {
     return notFound();
   }
 
-  const content = await markdownToHtml(post.content || "");
-
   return (
     <main>
       <Container>
         <article className="max-w-2xl mx-auto py-16 mb-32">
           <PostHeader title={post.title} date={post.date} />
-          <PostBody content={content} />
+          <PostBody content={post.content || ""} />
         </article>
       </Container>
     </main>

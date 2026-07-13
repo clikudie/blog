@@ -1,0 +1,38 @@
+---
+title: "Interactive Posts with MDX"
+excerpt: "This post is written in MDX, so it can drop live React components right into the prose — like the counter below."
+coverImage: "/assets/blog/interactive-playground/example.jpg"
+date: "2026-07-12T09:00:00.000Z"
+author:
+  name: Constant Likudie
+  picture: "/assets/blog/authors/joe.jpeg"
+ogImage:
+  url: "/assets/blog/interactive-playground/example.jpg"
+---
+
+This post is written in **MDX** — Markdown plus JSX. That means alongside normal
+prose, headings, and `code`, I can embed live, interactive React components.
+
+Here's a client-side component rendered inline:
+
+<Demo label="Clicks" />
+
+Everything above and below is still ordinary Markdown. The component runs in the
+browser, so it works even though the whole site is statically exported to GitHub
+Pages.
+
+## Images
+
+Images use standard Markdown. Drop the file in
+`public/assets/blog/<post-slug>/` and reference it with an absolute path:
+
+![An example image stored alongside the post](/assets/blog/interactive-playground/example.jpg)
+
+## How to add your own
+
+1. Create a client component under `src/app/_components/mdx/` (start it with
+   `"use client"`).
+2. Register it in `src/app/_components/mdx-components.tsx`.
+3. Use it by name in any `.mdx` post — no import needed.
+
+This is the pattern for playgrounds, charts, visualizations, and editors.

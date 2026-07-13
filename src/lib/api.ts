@@ -6,12 +6,16 @@ import { join } from "path";
 const postsDirectory = join(process.cwd(), "_posts");
 
 export function getPostSlugs() {
-  return fs.readdirSync(postsDirectory);
+  return fs.readdirSync(postsDirectory).filter((file) => /\.mdx?$/.test(file));
 }
 
 export function getPostBySlug(slug: string) {
-  const realSlug = slug.replace(/\.md$/, "");
-  const fullPath = join(postsDirectory, `${realSlug}.md`);
+  const realSlug = slug.replace(/\.mdx?$/, "");
+  // Prefer .mdx, fall back to .md so existing posts keep working.
+  const mdxPath = join(postsDirectory, `${realSlug}.mdx`);
+  const fullPath = fs.existsSync(mdxPath)
+    ? mdxPath
+    : join(postsDirectory, `${realSlug}.md`);
   const fileContents = fs.readFileSync(fullPath, "utf8");
   const { data, content } = matter(fileContents);
 
