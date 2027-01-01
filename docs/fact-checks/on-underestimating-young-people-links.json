@@ -1,0 +1,286 @@
+{
+  "checkedAt": "2027-01-01T03:06:28.438427+00:00",
+  "articleSha256": "840b56f77fee9f06f94bf59e8c128040e831ede7b8f35a900328f0c5c405b067",
+  "method": "Direct HTTPS GET with redirects followed; article contents and PDF pages reviewed. Verification screens, unrelated redirects and error pages were rejected.",
+  "entries": [
+    {
+      "person": "Wolfgang Amadeus Mozart",
+      "publisher": "Salzburg Tourism (PDF)",
+      "url": "https://www.salzburg.info/PDF/01_Salzburg/Mozart/Mozartways.pdf#page=4",
+      "final": "https://www.salzburg.info/PDF/01_Salzburg/Mozart/Mozartways.pdf#page=4",
+      "status": 200,
+      "type": "application/pdf",
+      "title": ""
+    },
+    {
+      "person": "Ruby Bridges",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/people/rubybridges.htm",
+      "final": "https://www.nps.gov/people/rubybridges.htm",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "title": "Ruby Bridges (U.S. National Park Service)"
+    },
+    {
+      "person": "Terence Tao",
+      "publisher": "University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Tao/",
+      "final": "https://mathshistory.st-andrews.ac.uk/Biographies/Tao/",
+      "status": 200,
+      "type": "text/html",
+      "title": "Terence Tao  (1975 - ) - Biography - MacTutor History of Mathematics"
+    },
+    {
+      "person": "James Clerk Maxwell",
+      "publisher": "King’s College London",
+      "url": "https://www.kcl.ac.uk/people/james-clerk-maxwell",
+      "final": "https://www.kcl.ac.uk/people/james-clerk-maxwell",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "James Clerk Maxwell | King&#x27;s College London"
+    },
+    {
+      "person": "William Kamkwamba",
+      "publisher": "TED",
+      "url": "https://www.ted.com/talks/william_kamkwamba_how_i_built_a_windmill",
+      "final": "https://www.ted.com/talks/william_kamkwamba_how_i_built_a_windmill",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "William Kamkwamba: How I built a windmill | TED Talk"
+    },
+    {
+      "person": "Nadia Comăneci",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1976-first-gymnast-to-score-a-perfect-10-at-an-olympics-games-392959",
+      "final": "https://www.guinnessworldrecords.com/news/2015/8/60/1976-first-gymnast-to-score-a-perfect-10-at-an-olympics-games-392959",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "1976: First Gymnast to Score a Perfect 10 at an Olympics Games | Guinness World Records"
+    },
+    {
+      "person": "Bobby Fischer",
+      "publisher": "FIDE",
+      "url": "https://www.fide.com/future-of-chess-and-clash-of-generations-at-grand-swiss-2025-in-samarkand/",
+      "final": "https://www.fide.com/future-of-chess-and-clash-of-generations-at-grand-swiss-2025-in-samarkand/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "Future of chess and clash of generations at Grand Swiss 2025 in Samarkand &#8211; International Chess Federation"
+    },
+    {
+      "person": "Louis Braille",
+      "publisher": "Library of Congress",
+      "url": "https://loc.gov/exhibits/louis-braille/overview.html",
+      "final": "https://loc.gov/exhibits/louis-braille/overview.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "Overview - Louis Braille: His Legacy and Influence | Exhibitions - Library of Congress"
+    },
+    {
+      "person": "Kelvin Doe",
+      "publisher": "KALW Public Radio",
+      "url": "https://www.kalw.org/show/crosscurrents/2012-12-03/turnstyle-self-taught-teenage-engineer-builds-radio-station-from-scrap-metal",
+      "final": "https://www.kalw.org/show/crosscurrents/2012-12-03/turnstyle-self-taught-teenage-engineer-builds-radio-station-from-scrap-metal",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "title": "Turnstyle: Self-taught teenage engineer builds radio station from scrap metal | KALW"
+    },
+    {
+      "person": "Malala Yousafzai",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/youngest-nobel-laureate-award",
+      "final": "https://www.guinnessworldrecords.com/world-records/youngest-nobel-laureate-award",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "Youngest Nobel laureate award | Guinness World Records"
+    },
+    {
+      "person": "John Collison",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089",
+      "final": "https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "Limerick teens sell software firm in multimillion\ndeal – The Irish Times"
+    },
+    {
+      "person": "Pelé",
+      "publisher": "FIFA",
+      "url": "https://publications.fifa.com/en/annual-report-2022/in-memoriam-2022/",
+      "final": "https://publications.fifa.com/en/annual-report-2022/in-memoriam-2022/",
+      "status": 200,
+      "type": "text/html",
+      "title": "FIFA Annual Report 2022: In memoriam | FIFA Publications"
+    },
+    {
+      "person": "Boyan Slat",
+      "publisher": "The Ocean Cleanup",
+      "url": "https://theoceancleanup.com/about/",
+      "final": "https://theoceancleanup.com/about/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "About | The Ocean Cleanup"
+    },
+    {
+      "person": "Gukesh Dommaraju",
+      "publisher": "US Chess Federation",
+      "url": "https://new.uschess.org/news/gukesh-wins-2024-fide-world-chess-championship-stunning-last-round-victory",
+      "final": "https://new.uschess.org/news/gukesh-wins-2024-fide-world-chess-championship-stunning-last-round-victory",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "Gukesh Wins 2024 FIDE World Chess Championship with Stunning Last-Round Victory | US Chess.org"
+    },
+    {
+      "person": "Bill Gates",
+      "publisher": "Computerworld",
+      "url": "https://www.computerworld.com/article/1564255/timeline-the-gates-era-at-microsoft.html",
+      "final": "https://www.computerworld.com/article/1564255/timeline-the-gates-era-at-microsoft.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "Timeline: The Gates era at Microsoft – Computerworld"
+    },
+    {
+      "person": "Mark Zuckerberg",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-115shrg37801/html/CHRG-115shrg37801.htm",
+      "final": "https://www.govinfo.gov/content/pkg/CHRG-115shrg37801/html/CHRG-115shrg37801.htm",
+      "status": 200,
+      "type": "text/html",
+      "title": "- FACEBOOK, SOCIAL MEDIA PRIVACY, AND THE USE AND ABUSE OF DATA"
+    },
+    {
+      "person": "Michael Dell",
+      "publisher": "University of Texas System (PDF)",
+      "url": "https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/agenda-book-tech-transfer/8-2013ttrpp208-226.pdf#page=6",
+      "final": "https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/agenda-book-tech-transfer/8-2013ttrpp208-226.pdf#page=6",
+      "status": 200,
+      "type": "application/pdf",
+      "title": ""
+    },
+    {
+      "person": "Blaise Pascal",
+      "publisher": "University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/",
+      "final": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/",
+      "status": 200,
+      "type": "text/html",
+      "title": "Blaise Pascal  (1623 - 1662) - Biography - MacTutor History of Mathematics"
+    },
+    {
+      "person": "Patrick Collison",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089",
+      "final": "https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "Limerick teens sell software firm in multimillion\ndeal – The Irish Times"
+    },
+    {
+      "person": "Évariste Galois",
+      "publisher": "University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/",
+      "final": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/",
+      "status": 200,
+      "type": "text/html",
+      "title": "Évariste Galois  (1811 - 1832) - Biography - MacTutor History of Mathematics"
+    },
+    {
+      "person": "Mary Shelley",
+      "publisher": "University of South Florida",
+      "url": "https://fcit.usf.edu/project/ms/",
+      "final": "https://fcit.usf.edu/project/ms/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "August 30: Mary Shelley | FCIT"
+    },
+    {
+      "person": "Phillis Wheatley",
+      "publisher": "Library of Congress (PDF)",
+      "url": "https://www.loc.gov/lcm/pdf/LCM_2018_0102.pdf#page=6",
+      "final": "https://www.loc.gov/lcm/pdf/LCM_2018_0102.pdf#page=6",
+      "status": 200,
+      "type": "application/pdf",
+      "title": ""
+    },
+    {
+      "person": "Steve Jobs",
+      "publisher": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/6140/Apple-Co-Founder-Steve-Jobs-is-Born/",
+      "final": "https://www.computinghistory.org.uk/det/6140/Apple-Co-Founder-Steve-Jobs-is-Born/",
+      "status": 200,
+      "type": "text/html",
+      "title": "Steve Jobs, co-founder of Apple, is born - Event  - Computing History"
+    },
+    {
+      "person": "Philo Farnsworth",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/bios/philo-t-farnsworth",
+      "final": "https://www.televisionacademy.com/bios/philo-t-farnsworth",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "Philo T. Farnsworth | Emmy Awards and Nominations  | Television Academy"
+    },
+    {
+      "person": "Isaac Newton",
+      "publisher": "University of Oxford",
+      "url": "https://www.history.ox.ac.uk/newton-project",
+      "final": "https://www.history.ox.ac.uk/newton-project",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "The Newton Project | Faculty of History"
+    },
+    {
+      "person": "Werner Heisenberg",
+      "publisher": "University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Heisenberg/",
+      "final": "https://mathshistory.st-andrews.ac.uk/Biographies/Heisenberg/",
+      "status": 200,
+      "type": "text/html",
+      "title": "Werner Heisenberg  (1901 - 1976) - Biography - MacTutor History of Mathematics"
+    },
+    {
+      "person": "Alan Turing",
+      "publisher": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/6028/Alan-Turing-invents-the-principle-of-the-modern-computer/",
+      "final": "https://www.computinghistory.org.uk/det/6028/Alan-Turing-invents-the-principle-of-the-modern-computer/",
+      "status": 200,
+      "type": "text/html",
+      "title": "Alan Turing invents the principle of the modern computer - Event  - Computing History"
+    },
+    {
+      "person": "Helen Keller",
+      "publisher": "American Foundation for the Blind",
+      "url": "https://afb.org/life-chronology",
+      "final": "https://afb.org/life-chronology",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "Chronology of Helen Keller&#039;s Life | American Foundation for the Blind"
+    },
+    {
+      "person": "Steve Wozniak",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/profile/steve-wozniak/",
+      "final": "https://computerhistory.org/profile/steve-wozniak/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "Steve Wozniak - CHM"
+    },
+    {
+      "person": "Lawrence Bragg",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/50-years-winner",
+      "final": "https://www.rigb.org/explore-science/explore/collection/50-years-winner",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "title": "50 years a winner | Royal Institution"
+    },
+    {
+      "person": "Inspiration: Fast",
+      "publisher": "Patrick Collison",
+      "url": "https://patrickcollison.com/fast",
+      "final": "https://patrickcollison.com/fast",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "title": "Fast · Patrick Collison"
+    }
+  ]
+}
