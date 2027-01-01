@@ -18,8 +18,8 @@ The personal anecdote and closing opinion are the author's account and argument.
   Meta” wording. The social network is still called Facebook; Meta is the parent
   company's later name. Replace the long hearing PDF link with its HTML version.
 - Maxwell: make clear that the paper was presented on his behalf.
-- Kelvin Doe: “had built” means these inventions existed by 15, rather than all
-  being made in that one year. Contemporary reporting supports the age.
+- Kelvin Doe: narrow the claim to his radio transmitter and generator, which the
+  working KALW report explicitly describes at 15.
 - Malala and Lawrence Bragg: state that each shared the relevant Nobel Prize.
 - Galois: describe work left by his death at 20, without suggesting later
   publication or recognition happened during his lifetime.
@@ -27,41 +27,62 @@ The personal anecdote and closing opinion are the author's account and argument.
   link with the Library of Congress magazine that supports both age and priority.
 - Both Collisons: replace “co-sold” with ordinary wording while retaining the
   contemporary report's ages and its nonspecific multimillion-dollar value.
+- Pascal: describe the start of development at 19, rather than imply that all work
+  on the calculator was complete then. The university biography dates the work
+  to 1642–1645 and the start of production to 1642.
+
+## Source presentation and link checks
+
+The owner requested ordinary claim text with a separate named source, following
+Patrick Collison's Fast article. Each entry now ends with `Source: [Publisher](URL)`.
+No new layout component or sidebar is needed, and the links wrap naturally on phones.
+
+Direct requests found that the old IMO Foundation PDF returns 404. Several other
+original links returned access errors or timed out. An apparently successful
+archive request redirected to a connection-check page, so it was rejected. These
+are not presented as working sources. Replacements use institutional material,
+recognized record authorities, or established reporting. All 30 people are retained.
+
+Each retained destination must return HTTP 200, contain the relevant article or a
+real PDF, and support the cited claim. A homepage, verification screen, search
+listing or unrelated redirect does not qualify. PDF references point to the
+relevant page. Results are recorded in the adjacent `on-underestimating-young-people-links.json`.
+A passing check records availability at that time; publishers may change pages later.
 
 ## Claim-by-claim evidence
 
-| Person | Age | Finding and source |
+| Person | Age | Source and reviewed evidence |
 | --- | --- | --- |
-| Wolfgang Amadeus Mozart | 5 | Confirmed. [Morgan Library](https://www.themorgan.org/exhibitions/online/mozart/402) dates his earliest known works to 1761 and says five. His father wrote down the notation. |
-| Ruby Bridges | 6 | Confirmed for William Frantz Elementary, not a claim that she was the only child desegregating New Orleans schools. [National Park Service](https://www.nps.gov/people/rubybridges.htm). |
-| Terence Tao | 12 | Confirmed. [IMO Foundation](https://www.imo-official.org/TerenceTao.pdf) identifies his 1988 gold and record age. |
-| James Clerk Maxwell | 14 | Confirmed. [King's College London](https://www.kcl.ac.uk/people/james-clerk-maxwell) identifies the paper and James Forbes as its presenter. |
-| William Kamkwamba | 14 | Confirmed. [TED's account of his talk](https://www.ted.com/talks/william_kamkwamba_how_i_built_a_windmill) explicitly gives 14. |
-| Nadia Comăneci | 14 | Confirmed. [IOC](https://www.olympics.com/ioc/news/snapped-reflections-and-revelations-on-comaneci-s-perfect-10) identifies the first Olympic gymnastics 10 at Montreal 1976. |
-| Bobby Fischer | 15 | Confirmed as a record at the time, not today's youngest-grandmaster record. [Biography](https://www.bobbyfischer.com/biography/prodigy-years) and the [World Chess Hall of Fame chronology](https://worldchesshof.org/wp-content/uploads/2025/02/USChess80BrochureFinalWeb.pdf) place the title in 1958. |
-| Louis Braille | 15 | Confirmed for the initial version, not all later refinements. [Library of Congress](https://loc.gov/exhibits/louis-braille/overview.html) explicitly says “By fifteen.” |
-| Kelvin Doe | 15 | Confirmed by contemporary [Engineering.com reporting](https://www.engineering.com/self-taught-african-teen-wows-m-i-t/) and [public-broadcast interview material](https://americanarchive.org/catalog/cpb-aacip-522-w950g3j743). Revised to “had built.” |
-| Malala Yousafzai | 17 | Confirmed. [Guinness](https://www.guinnessworldrecords.com/records/hall-of-fame/malala-yousafzai-youngest-nobel-prize-winner) identifies the 2014 Nobel Peace Prize and youngest Nobel laureate record. |
-| John Collison | 17 | Confirmed at the acquisition announcement. [The Irish Times, 27 March 2008](https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089). The reported deal value is not treated as a verified exact cash amount. |
-| Pelé | 17 | Confirmed. [FIFA](https://publications.fifa.com/en/annual-report-2022/in-memoriam-2022/) describes his role in Brazil's first World Cup win in 1958. |
-| Boyan Slat | 18 | Confirmed. [The Ocean Cleanup](https://theoceancleanup.com/about/) dates its founding to 2013 at 18. |
-| Gukesh Dommaraju | 18 | Confirmed for the undisputed title in 2024. [FIDE's championship biography](https://worldchampionship.fide.com/gukesh-d) uses that exact qualification; it avoids confusing the record with the earlier split-title period. |
-| Bill Gates | 19 | Confirmed. [Gates's account](https://www.gatesnotes.com/meet-bill/microsoft), [Microsoft's timeline](https://news.microsoft.com/facts-about-microsoft/) and [Computerworld's chronology](https://www.computerworld.com/article/1564255/timeline-the-gates-era-at-microsoft.html) place the Gates–Allen founding in 1975, at 19. |
-| Mark Zuckerberg | 19 | Confirmed. [Congressional hearing record](https://www.govinfo.gov/content/pkg/CHRG-115shrg37801/html/CHRG-115shrg37801.htm) states February 2004 and age 19. Wording now credits co-founders. |
-| Michael Dell | 19 | Confirmed, including $1,000 initial capital. [Michael & Susan Dell Foundation](https://www.dell.org/employee/michael-dell/). |
-| Blaise Pascal | 19 | Confirmed. [Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator) says the original machine was completed in 1642 at 19. “One of the earliest” avoids a disputed absolute-first claim. |
-| Patrick Collison | 19 | Confirmed by the same contemporary [Irish Times report](https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089) as John's entry. |
-| Évariste Galois | 20 | Confirmed as work left by his death in May 1832. [University of St Andrews' MacTutor biography](https://mathshistory.st-andrews.ac.uk/Biographies/Galois/) distinguishes his lifetime work from publication in 1846. |
-| Mary Shelley | 20 | Confirmed: began at 18, first edition published in 1818 at 20. [University of South Florida](https://fcit.usf.edu/project/ms/). |
-| Phillis Wheatley | Approximately 20 | Confirmed with the qualification retained. [Library of Congress Magazine, January/February 2018, printed page 4 (PDF page 6)](https://www.loc.gov/lcm/pdf/LCM_2018_0102.pdf#page=6) explicitly supports both the age and the first volume of poetry by an African American. |
-| Steve Jobs | 21 | Confirmed: born February 1955; Apple founded April 1976. [Centre for Computing History](https://www.computinghistory.org.uk/det/6140/Apple-Co-Founder-Steve-Jobs-is-Born/). |
-| Philo Farnsworth | 21 | Confirmed: born August 1906, transmission September 1927. [Television Academy biography](https://www.televisionacademy.com/bios/philo-t-farnsworth) and [dated account](https://www.televisionacademy.com/features/news/elma-farnsworth-passes-98). This is electronic television, not a claim that no earlier mechanical television existed. |
-| Isaac Newton | 22–23 | Revised. [Oxford's Newton Project description](https://www.history.ox.ac.uk/newton-project) supports calculus and light/colour work in 1665–1666. [Newton chronology](https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance) distinguishes later universal gravitation. |
-| Werner Heisenberg | 23 | Confirmed. [American Physical Society's historical account](https://www.aps.org/apsnews/2025/07/werner-heisenberg-pioneers-quantum-mechanics) explicitly gives 23 for the 1925 breakthrough. |
-| Alan Turing | 24 | Confirmed for publication, not initial submission. [Centre for Computing History](https://www.computinghistory.org.uk/det/6028/Alan-Turing-invents-the-principle-of-the-modern-computer/) distinguishes submission in May 1936 from publication that November. He turned 24 in June. |
-| Helen Keller | 24 | Confirmed. [American Foundation for the Blind chronology](https://afb.org/life-chronology) gives birth on 27 June 1880 and graduation on 28 June 1904. |
-| Steve Wozniak | 25 | Confirmed for co-founding Apple and taking the Apple I to market. [Computer History Museum](https://www.computerhistory.org/tdih/august/11/) gives birth on 11 August 1950 and the commercial work in 1976. |
-| Lawrence Bragg | 25 | Confirmed. [Royal Institution](https://www.rigb.org/explore-science/explore/collection/50-years-winner) gives 25; the [University of Melbourne research-record guide](https://www.austehc.unimelb.edu.au/guides/brag/BRAP003.htm) confirms the 1915 prize shared with his father for X-ray crystallography. |
+| Wolfgang Amadeus Mozart | 5 | [Salzburg Tourism (PDF)](https://www.salzburg.info/PDF/01_Salzburg/Mozart/Mozartways.pdf#page=4). The biography gives his January 1756 birth and first compositions in 1761; PDF page 4. |
+| Ruby Bridges | 6 | [National Park Service](https://www.nps.gov/people/rubybridges.htm). Identifies her age as six and the particular school. This is not a claim that she was the only child desegregating New Orleans schools. |
+| Terence Tao | 12 | [University of St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Tao/). Gives his birth date, 1988 gold medal and youngest-gold-medallist record. Replaces the missing IMO PDF. |
+| James Clerk Maxwell | 14 | [King’s College London](https://www.kcl.ac.uk/people/james-clerk-maxwell). Identifies age 14 and James Forbes as the presenter of his paper. |
+| William Kamkwamba | 14 | [TED](https://www.ted.com/talks/william_kamkwamba_how_i_built_a_windmill). The description explicitly identifies age 14 and the electricity-generating windmill. |
+| Nadia Comăneci | 14 | [Guinness World Records](https://www.guinnessworldrecords.com/news/2015/8/60/1976-first-gymnast-to-score-a-perfect-10-at-an-olympics-games-392959). The historical account identifies the first Olympic gymnastics 10 and her age as 14. |
+| Bobby Fischer | 15 | [FIDE](https://www.fide.com/future-of-chess-and-clash-of-generations-at-grand-swiss-2025-in-samarkand/). The federation describes his 1958 grandmaster title at 15 years six months and the later breaking of that record. Replaces the privately run biography. |
+| Louis Braille | 15 | [Library of Congress](https://loc.gov/exhibits/louis-braille/overview.html). Confirms the initial system by fifteen, distinguishing subsequent refinements. |
+| Kelvin Doe | 15 | [KALW Public Radio](https://www.kalw.org/show/crosscurrents/2012-12-03/turnstyle-self-taught-teenage-engineer-builds-radio-station-from-scrap-metal). The 2012 public-radio report explicitly identifies age 15, the FM transmitter and the generator. The battery detail is omitted because this article does not describe it. |
+| Malala Yousafzai | 17 | [Guinness World Records](https://www.guinnessworldrecords.com/world-records/youngest-nobel-laureate-award). Identifies her July 1997 birth, shared 2014 Peace Prize and youngest Nobel laureate record. |
+| John Collison | 17 | [The Irish Times](https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089). The contemporary acquisition report gives John as 17 and describes the multimillion-dollar sale. No exact cash amount is claimed. |
+| Pelé | 17 | [FIFA](https://publications.fifa.com/en/annual-report-2022/in-memoriam-2022/). Describes his role in Brazil’s first World Cup win in 1958 at 17. |
+| Boyan Slat | 18 | [The Ocean Cleanup](https://theoceancleanup.com/about/). The organization dates its founding to 2013 at age 18. |
+| Gukesh Dommaraju | 18 | [US Chess Federation](https://new.uschess.org/news/gukesh-wins-2024-fide-world-chess-championship-stunning-last-round-victory). The national federation reports his 2024 classical-title win at 18 and the age record; “undisputed” distinguishes the earlier split-title period. |
+| Bill Gates | 19 | [Computerworld](https://www.computerworld.com/article/1564255/timeline-the-gates-era-at-microsoft.html). The chronology explicitly dates the Gates–Allen founding to 1975 and identifies Gates as 19. |
+| Mark Zuckerberg | 19 | [U.S. Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg37801/html/CHRG-115shrg37801.htm). The congressional record states February 2004 and age 19. The entry credits co-founders. |
+| Michael Dell | 19 | [University of Texas System (PDF)](https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/agenda-book-tech-transfer/8-2013ttrpp208-226.pdf#page=6). The regents’ packet explicitly identifies the 19-year-old student, founding and $1,000 savings; PDF page 6. |
+| Blaise Pascal | 19 | [University of St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/). Gives his June 1623 birth, development from 1642–1645 and production starting in 1642. The claim now describes beginning the work. |
+| Patrick Collison | 19 | [The Irish Times](https://www.irishtimes.com/news/limerick-teens-sell-software-firm-in-multimillion-deal-1.907089). The same contemporary acquisition report identifies Patrick as 19. |
+| Évariste Galois | 20 | [University of St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Galois/). Gives his lifetime dates and distinguishes his early work from publication in 1846, after his death at 20. |
+| Mary Shelley | 20 | [University of South Florida](https://fcit.usf.edu/project/ms/). Explicitly says writing began at 18 and the first edition appeared in 1818 when she was 20. |
+| Phillis Wheatley | approximately 20 | [Library of Congress (PDF)](https://www.loc.gov/lcm/pdf/LCM_2018_0102.pdf#page=6). Explicitly supports both approximately 20 and the first volume of poetry by an African American; printed page 4, PDF page 6. |
+| Steve Jobs | 21 | [Centre for Computing History](https://www.computinghistory.org.uk/det/6140/Apple-Co-Founder-Steve-Jobs-is-Born/). Gives his February 1955 birth and Apple’s April 1976 founding. |
+| Philo Farnsworth | 21 | [Television Academy](https://www.televisionacademy.com/bios/philo-t-farnsworth). Gives his August 1906 birth and the 1927 electronic television work. The claim does not exclude earlier mechanical television. |
+| Isaac Newton | 22–23 | [University of Oxford](https://www.history.ox.ac.uk/newton-project). Describes the calculus and light/colour work of 1665–1666, at 22–23. It distinguishes the later 1687 synthesis of universal gravitation. |
+| Werner Heisenberg | 23 | [University of St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Heisenberg/). Gives his December 1901 birth and the summer 1925 work, before his 24th birthday. |
+| Alan Turing | 24 | [Centre for Computing History](https://www.computinghistory.org.uk/det/6028/Alan-Turing-invents-the-principle-of-the-modern-computer/). Distinguishes submission in May 1936 from publication that November; he turned 24 in June. |
+| Helen Keller | 24 | [American Foundation for the Blind](https://afb.org/life-chronology). Gives birth on 27 June 1880 and graduation on 28 June 1904. |
+| Steve Wozniak | 25 | [Computer History Museum](https://computerhistory.org/profile/steve-wozniak/). Describes Apple I design and commercialization in 1976. The age is anchored to Apple’s April founding, before his August 26th birthday. |
+| Lawrence Bragg | 25 | [Royal Institution](https://www.rigb.org/explore-science/explore/collection/50-years-winner). Explicitly identifies age 25, the 1915 prize shared with his father and X-ray crystallography. |
 
 ## Publication layout
 
